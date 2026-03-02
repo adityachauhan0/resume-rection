@@ -1,0 +1,8 @@
+.git
+.clerk
+.next
+node_modules
+npm-debug.log
+*.pyc
+__pycache__/
+.env

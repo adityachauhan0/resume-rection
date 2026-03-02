@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.env
+.clerk/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+*.log
